@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Parameter zero gives lag three, and every permitted lag is at least three.",
+      "clause": "quadratic-lags",
+      "conclusion": "The downstream least-period assertion applies separately to every lag in the quadratic family.",
+      "definitions": "The local natural-number lag is four times the square of the parameter plus three.",
+      "dependencies": "The lag expression uses natural-number multiplication, exponentiation and addition.",
+      "hypotheses": "Each such lag uses the specified initial sequence of rule A with no further restriction on the parameter.",
+      "nonvacuity": "The natural-number parameter covers an infinite family and its lag is defined at each value.",
+      "quantifiers": "The outer universal natural-number parameter covers every nonnegative integer in the first assertion.",
+      "scope_and_credit": "Steven Finch gives this parameter family as the first assertion of Conjecture Fourteen on page five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is unconstrained. Index one belongs to the zero prefix and the lag index is fixed separately.",
+      "clause": "positive-index-initial-values",
+      "conclusion": "The sequence predicate imposes exactly the initial values for the trajectory referenced by the conjecture.",
+      "definitions": "A natural-indexed function into integers modulo three represents the paper's sequence on positive indices.",
+      "dependencies": "The initial values use the zero and one of the residue ring modulo three supplied by Mathlib.",
+      "hypotheses": "Every positive initial index below the lag has value zero, and the term at the lag has value one.",
+      "nonvacuity": "The rules prescribe the first positive terms and the target also requires a full trajectory to exist.",
+      "quantifiers": "At each chosen lag, Lean quantifies over every natural index from one up to and excluding the lag.",
+      "scope_and_credit": "These initial conditions are from Steven Finch's common setup on page one and are used for rule A.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first recurrence step the referenced indices are the lag and one. Both subtractions stay positive.",
+      "clause": "recurrence-rule-a",
+      "conclusion": "The recurrence constrains every later term of the positive-index trajectory to rule A.",
+      "definitions": "The next value adds the preceding term to the square of the term at the specified lag, modulo three.",
+      "dependencies": "The recurrence uses natural index subtraction and addition and squaring in the residue ring modulo three.",
+      "hypotheses": "The lag is positive and the lower index bound ensures both preceding terms are already specified.",
+      "nonvacuity": "At every later step both inputs have already been defined, so the initial values determine a trajectory.",
+      "quantifiers": "For each admissible sequence the recurrence applies at every natural index starting one above the lag.",
+      "scope_and_credit": "The formula is Steven Finch's rule A on page one. The starting index is explicit in the setup on page six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The threshold can be zero and the candidate period starts at one. The index at the threshold is outside the equality test.",
+      "clause": "eventual-period-definition",
+      "conclusion": "A period qualifies exactly when the shift preserves all terms beyond some common threshold.",
+      "definitions": "The predicate compares a term shifted by the period with the original term at the same tail position.",
+      "dependencies": "The equality is computed in the residue ring and the period and threshold are natural numbers.",
+      "hypotheses": "The strict inequality on the index restricts the test to positive indices even when the threshold is zero.",
+      "nonvacuity": "Page one explains eventual periodicity by the finite set of lag blocks and the deterministic update rule.",
+      "quantifiers": "A candidate period is positive. A nonnegative threshold exists such that the equality holds at every larger index.",
+      "scope_and_credit": "This is Steven Finch's definition of eventual periodicity on page one. The target asks only for the least period.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The assertion includes the lag three case and uses the same positive-index convention for every lag.",
+      "clause": "least-eventual-period-four",
+      "conclusion": "The least positive eventual period is exactly four, so periods one, two and three are excluded from the period set.",
+      "definitions": "The least-element predicate both admits four as an eventual period and orders it below every other eventual period.",
+      "dependencies": "The target uses Mathlib's least-element predicate and the local period definition. Finch's capture criterion is background for the conjecture.",
+      "hypotheses": "The period test is applied to trajectories satisfying all of rule A and the initial conditions at the prescribed lag.",
+      "nonvacuity": "An explicit existence conjunct rules out vacuity, and the deterministic recurrence fixes all positive terms for any two choices of term zero.",
+      "quantifiers": "For every parameter the target requires an admissible sequence and asserts the least-period condition for every such sequence.",
+      "scope_and_credit": "The conclusion is Finch's first assertion on page five. The odd-power family is separately posed in the same conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b5096c8fdc682831d3f946cd542bae702f1d14fddcd3694f603619ba25ee5204",
+  "repository": "lean4human/L4H-20261211-141403-F7E0-FinchQuadraticLagPeriodFour",
+  "reviewer_operation": "site-review-TZGYEPwWNgRtyuPVAco3HTzU8ZPFG5UUz-Nh_R_-VR0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first assertion of Conjecture Fourteen is a complete universal claim about the quadratic lag family. The frozen target preserves the natural parameter, all the positive-index initial values and recurrence steps, the positive period and strict tail condition, and the equality of the least period to four. The explicit existence conjunct expresses the source sequence's existence. Its positive indices are uniquely determined by the initial values and forward recurrence. The second assertion is separately quantified over odd powers of three and is registered as a separate problem.",
+  "source_digest": "0c12ecfd6ea9c0143c9df59d6cd1f4e85f7382ad965c4746dc43593356e35ccc",
+  "target_id": "proposition"
+}
