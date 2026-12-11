@@ -24,6 +24,30 @@
           "value": "这个猜想询问，在整个二次滞后量族上，由给定初值生成的序列是否最终都进入最小周期为四的循环。"
         }
       },
+      "review": {
+        "boundary_cases": "The first parameter gives lag three. The initial terms start at one, the recurrence starts one index after the lag, and a zero threshold starts the period test at one.",
+        "correspondence": {
+          "conclusion": "For every nonnegative parameter, the least positive eventual period at the corresponding quadratic lag is four.",
+          "correspondence": "Lean uses natural parameters and indices, residues modulo three, the source initialization and update, and the least element of the positive eventual periods.",
+          "definitions": "Section One on page one defines the positive-index sequence modulo three, its rule A and the least positive eventual period. The setup on page six states the starting index of the recurrence explicitly.",
+          "hypotheses": "The paper's trajectory starts with zero at positive indices below the lag and one at the lag, then follows rule A at every larger index.",
+          "reviewer": "site-review-TZGYEPwWNgRtyuPVAco3HTzU8ZPFG5UUz-Nh_R_-VR0",
+          "scope": "The separately stated odd powers of three form the second assertion of Conjecture Fourteen. Conjecture Twenty Three concerns the capture offset conditional on already having period four.",
+          "source_statement": "The first assertion of Conjecture Fourteen in Section Four on page five quantifies over all nonnegative parameters of the quadratic lag family."
+        },
+        "dependencies": "Finch's definitions on page one and the explicit recurrence bound on page six determine the formal target. Mathlib provides modular arithmetic and the least-element predicate. The cycle-shape result and capture criterion on page five describe related facts about the same recurrence.",
+        "domains": "The parameters, lags, indices, period candidates and thresholds are natural numbers with the stated positive-index and positive-period bounds. Sequence values are residues modulo three.",
+        "evidence": {
+          "audit_sha256": "870e2459af710781b11c1f91cf56b2dd2a498b6c655fd40f68fd478feb6f4463",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b5096c8fdc682831d3f946cd542bae702f1d14fddcd3694f603619ba25ee5204"
+        },
+        "nonvacuity": "For every lag here, the two indices referenced by the recurrence are positive and strictly earlier than the new term. The initial prefix therefore determines a unique positive-index sequence, and any choice at index zero extends it to Lean's domain. The target asserts existence explicitly.",
+        "preparer": "site-publication-8271c7a9420c40d89d9fce96be0729e20b04aac7",
+        "reviewer": "site-review-TZGYEPwWNgRtyuPVAco3HTzU8ZPFG5UUz-Nh_R_-VR0",
+        "source_sha256": "0c12ecfd6ea9c0143c9df59d6cd1f4e85f7382ad965c4746dc43593356e35ccc",
+        "target_digest": "d312ce0433d18ba32a97ec93fcf179e5e21ead679eab28d87e37e880e14bbf0d"
+      },
       "source": {
         "authors": [
           "Steven Finch"
@@ -34,7 +58,7 @@
         "revision": "8271c7a9420c40d89d9fce96be0729e20b04aac7",
         "sha256": "0c12ecfd6ea9c0143c9df59d6cd1f4e85f7382ad965c4746dc43593356e35ccc"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d312ce0433d18ba32a97ec93fcf179e5e21ead679eab28d87e37e880e14bbf0d"
     }
   }
