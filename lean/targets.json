@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-141403-F7E0-FinchQuadraticLagPeriodFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer $m$, the least positive eventual period of Finch’s recurrence A at lag $4m^2+3$ is four. In the paper’s notation, $$N_A(4m^2+3)=4\\qquad(m\\in\\mathbb{Z}_{\\ge 0}).$$",
+          "title": "Finch’s conjecture on eventual period four for quadratic lags",
+          "value": "The conjecture asks whether the specified initial sequence reaches an eventual cycle of least period four throughout a quadratic family of lags."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $m$，Finch 的递推规则甲在滞后量为 $4m^2+3$ 时，最小正最终周期为四。用原文记号表示，即 $$N_A(4m^2+3)=4\\qquad(m\\in\\mathbb{Z}_{\\ge 0}).$$",
+          "title": "Finch 关于二次参数族最终周期为四的猜想",
+          "value": "这个猜想询问，在整个二次滞后量族上，由给定初值生成的序列是否最终都进入最小周期为四的循环。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Steven Finch"
+        ],
+        "locator": "Section Four, page five, first assertion of Conjecture Fourteen",
+        "path": "README.md",
+        "prior_credit": "Steven Finch posed the quadratic lag assertion as the first part of Conjecture Fourteen and reported checking the first twelve cases.",
+        "revision": "8271c7a9420c40d89d9fce96be0729e20b04aac7",
+        "sha256": "0c12ecfd6ea9c0143c9df59d6cd1f4e85f7382ad965c4746dc43593356e35ccc"
+      },
+      "state": "preparing",
+      "target_digest": "d312ce0433d18ba32a97ec93fcf179e5e21ead679eab28d87e37e880e14bbf0d"
+    }
+  }
 }
